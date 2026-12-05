@@ -10,10 +10,10 @@
     "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
     "name": "rolldown-runtime"
   },
-  "node_modules/@base-ui/utils/useRefWithInit.mjs": {
-    "file": "_next/static/chunks/useRefWithInit-CvYt7XOQ.js",
-    "name": "useRefWithInit",
-    "src": "node_modules/@base-ui/utils/useRefWithInit.mjs",
+  "components/portfolio/ArchitectureExplorer.tsx": {
+    "file": "_next/static/chunks/ArchitectureExplorer-Du8chDzl.js",
+    "name": "ArchitectureExplorer",
+    "src": "components/portfolio/ArchitectureExplorer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
@@ -21,7 +21,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-BI2eDaA8.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-CTxI9jeF.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -30,7 +30,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CtbRYYua.js",
+    "file": "_next/static/chunks/layout-segment-context-Bx4zmwWS.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -51,7 +51,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-C1G3gAxC.js",
+    "file": "_next/static/chunks/index-BMSlljBd.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -63,7 +63,7 @@
       "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
       "virtual:vinext-app-browser-entry",
       "node_modules/vinext/dist/shims/layout-segment-context.js",
-      "node_modules/@base-ui/utils/useRefWithInit.mjs",
+      "components/portfolio/ArchitectureExplorer.tsx",
       "node_modules/vinext/dist/shims/streamed-icons.js"
     ]
   }
